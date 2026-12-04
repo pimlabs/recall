@@ -14,6 +14,23 @@ Versions follow [semver](https://semver.org). Below 1.0 the minor number is
 where breaking changes live, and this project has exactly one user, so a
 break will be described here in full rather than smoothed over.
 
+## Unreleased
+
+- **`url` 2.5.9** (was 2.5.8) in the server, for
+  [RUSTSEC-2026-0592](https://rustsec.org/advisories/RUSTSEC-2026-0592): a
+  `blob:` URL nested deeply enough could overflow the stack in
+  `Url::origin()`. The server could not be reached that way: the passkey
+  code that calls it returns earlier when the scheme is not the server's own
+  `https`. Nothing needs changing beyond the upgrade.
+- **`ed25519-dalek` 3** (was 2), the Ed25519 implementation that signs and
+  verifies requests in the client, the worker and the server, with
+  `curve25519-dalek` 5.1.0 (was 4.1.3), for
+  [RUSTSEC-2026-0620](https://rustsec.org/advisories/RUSTSEC-2026-0620), a
+  miscomputation in the AVX-512 backend. Released builds never selected that
+  backend, since 4.1.3 offers it only on nightly Rust. Keys and signatures
+  are unchanged: a client and a server on either side of this upgrade still
+  accept each other's requests.
+
 ## 0.4.19 — 2026-11-14
 
 - **SQLite 3.54.1** (was 3.51.3), built into the client and the server, for
