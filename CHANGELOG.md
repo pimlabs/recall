@@ -14,7 +14,7 @@ Versions follow [semver](https://semver.org). Below 1.0 the minor number is
 where breaking changes live, and this project has exactly one user, so a
 break will be described here in full rather than smoothed over.
 
-## Unreleased
+## 0.4.20 — 2026-12-04
 
 - **`url` 2.5.9** (was 2.5.8) in the server, for
   [RUSTSEC-2026-0592](https://rustsec.org/advisories/RUSTSEC-2026-0592): a
