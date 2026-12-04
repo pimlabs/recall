@@ -925,7 +925,7 @@ arriving new**, and **it has to stay cheap**.
       wrong scope, and, when asked, contradictions between notes. That is the
       cheap end of layer (1) plus an age signal. Layer (2), checking a claim
       against the live system, and the client-side review of each claim
-      described above are still open: the worker sees what memory holds,
+      described above were still open then: the worker sees what memory holds,
       not the repository or the running system, so it can say a note is
       old, not that it is wrong.
 

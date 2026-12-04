@@ -158,8 +158,8 @@ try {
     Check "latest ($new): downloaded $newZip" (Test-Log "latest-new" "downloading $newZip (v$new)")
     Check "latest ($new): recall.exe runs" (Test-Installed "latest-new")
 
-    # Until 0.4.6 ships, latest is 0.4.5, and install.ps1 is served from
-    # main: it has to find the old name for it.
+    # Releases up to 0.4.5 used the old archive name, and install.ps1 is
+    # served from main: pointed at one of them, it still has to find that name.
     Set-Content -Path $latest -Value $old -Encoding Ascii
     Check "latest ($old): installs" ((Install-Recall "latest-old") -eq 0)
     Check "latest ($old): downloaded $oldZip" (Test-Log "latest-old" "downloading $oldZip (v$old)")
