@@ -13,7 +13,7 @@
 //! No Anthropic API key appears anywhere here, as anywhere in Recall: the
 //! merge rides whatever account the CLI on this machine is logged in to.
 //!
-//! The crate has two unconditional parts, so `recall-server` and (later)
+//! The crate has two unconditional parts, so `recall-server` and
 //! `recall`'s own CLI can use them without the job loop: [`merge`] is the
 //! merge itself, the prompt and the flags that keep it cheap, and
 //! [`redact`] finds and masks secrets in memory text

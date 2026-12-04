@@ -271,8 +271,8 @@ check "latest ($NEW): installs" install_sh "$WORK/sh-latest-new"
 check "latest ($NEW): the binary is recall-$HOST's" \
   says "recall $NEW $HOST" "$WORK/sh-latest-new/recall" version
 
-# Until 0.4.6 ships, latest is 0.4.5, and install.sh is served from main:
-# it has to find the old name for it.
+# Releases up to 0.4.5 used the old archive name, and install.sh is served
+# from main: pointed at one of them, it still has to find that name.
 echo "$OLD" >"$WORK/root/LATEST"
 check "latest ($OLD): installs" install_sh "$WORK/sh-latest-old"
 check "latest ($OLD): the binary is recall_$OLD_HOST's" \
