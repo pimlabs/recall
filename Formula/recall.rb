@@ -20,28 +20,28 @@
 class Recall < Formula
   desc "Sync Claude Code's auto memory across machines and cloud sessions"
   homepage "https://github.com/pimlabs/recall"
-  version "0.4.19"
+  version "0.4.20"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/pimlabs/recall/releases/download/v#{version}/recall-aarch64-apple-darwin.tar.gz"
-      sha256 "333728871cf82d53969c88089f44044cde284866ec003e7fd8b5d4d2fd926ff6"
+      sha256 "d20f8e227ccdbc065b0d495b4bae3ca21534320ef4375aeee1a73484fc6eb11a"
     end
     on_intel do
       url "https://github.com/pimlabs/recall/releases/download/v#{version}/recall-x86_64-apple-darwin.tar.gz"
-      sha256 "5763e3f8708ca332e004b2aeb4d3fb14540ce102aca6f9083a6c254e8667c538"
+      sha256 "a2a4acab42374c43f5c92a0dc75c51f3b009d6c15a34c7a47fd9ef5e25d5330b"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/pimlabs/recall/releases/download/v#{version}/recall-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c65b0ff062742d05d4e2dfa5066a49eb4222ca3e657d573c586ab1fba824ad54"
+      sha256 "ac9baea210e1d019eba757a464705209cc24f2256c60f3500518ab1d401eef86"
     end
     on_intel do
       url "https://github.com/pimlabs/recall/releases/download/v#{version}/recall-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "53c6800910e00d18678e4627578957051cea8fc068d176d2cde5a0daa7b09ed3"
+      sha256 "32423ce36b3abaeecbdf0f572069c43578401efe82e58761fc74b25bab40fec9"
     end
   end
 
