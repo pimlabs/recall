@@ -478,7 +478,7 @@ jobs:
       # token. It exports those values into the environment of the steps
       # after it, and nothing else.
       - name: Expose the Actions cache service to the build step
-        uses: crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487 # v4.0.0
+        uses: crazy-max/ghaction-github-runtime@878d8b7a6623bf7103d29f99dc61bf060c1253a5 # v4.1.0
 
       # The image, both ways it can be built. This is where a crate rename
       # slipped through once: the Dockerfile has no file extension and was
